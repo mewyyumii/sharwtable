@@ -1,0 +1,59 @@
+/* Tinted blocks separate tasks without fencing in the full-width page. */
+:root{--component:#f1e5d4;--component-card:#fbf2e6;--danger-tint:#f3ded4;--danger-ink:#792b24}
+:root[data-theme="dark"]{--paper:#101010;--desk:#101010;--ink:#fff2e6;--muted:#dccabe;--dim:#cbb7a8;--line:#5d483a;--rule:#d9bba7;--accent:#ffa76d;--accent-dark:#ffc09a;--quiet:#3a281e;--cta:#ffa76d;--cta-hover:#ffc09a;--cta-ink:#21150f;--component:#1d1a18;--component-card:#29221e;--danger-tint:#382420;--danger-ink:#ffac99}
+.app-top{position:relative;isolation:isolate}
+.component-block,.component-card,.bill-form-section,.bill-review>.bills-list,.bills-stats{min-width:0;border:0;border-radius:9px;background:var(--component);padding:clamp(13px,2.1vw,27px)}
+.component-block>.fields{margin-top:13px}
+.component-card{background:var(--component-card);padding:clamp(11px,1.7vw,19px)}
+.scan-components,.scan-main-stack,.receipt-item-grid,.split-item-grid{display:grid;min-width:0;gap:14px}
+.scan-main-stack{gap:18px}
+.receipt-item-grid,.split-item-grid{margin-top:12px}
+.scan-totals{align-self:start}
+.scan-totals .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+.receipt-card-fields{grid-template-columns:minmax(0,1.65fr) minmax(60px,.68fr) minmax(95px,.9fr);margin-top:4px}
+.receipt-card-fields input{min-height:44px}
+.receipt-item-card .row,.split-item-card .row{gap:8px}
+.receipt-item-card .entry-name,.split-item-card .entry-name{margin:0;flex:1;min-width:0}
+.split-item-card .money,.receipt-sum .money,.spend-amount .money{overflow-wrap:anywhere;text-align:end}
+.receipt-sum{border-top:1px solid var(--line);padding-top:11px;margin-top:14px}
+.component-merchant{align-items:center;gap:13px}
+.component-merchant h2{min-width:0;overflow-wrap:anywhere}
+.split-receipt .mode-tabs{margin-top:12px}
+.split-assignment-hint{margin-top:11px}
+.ledger-sheet .split-item-card .assignments{margin-top:12px}
+.split-receipt :is(.mode-tabs,.assignments){gap:8px 10px}
+.ledger-sheet .split-receipt :is(.mode-tabs,.assignments) .chip{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  min-height:44px;min-width:64px;max-width:100%;padding:8px 12px;border-radius:6px;
+  background:var(--field);color:var(--muted);border:1px solid var(--control-border);
+  overflow-wrap:anywhere;text-align:center;
+}
+.ledger-sheet .split-receipt :is(.mode-tabs,.assignments) .chip:hover:not([aria-pressed="true"]){
+  background:var(--quiet);color:var(--ink);
+}
+.ledger-sheet .split-receipt :is(.mode-tabs,.assignments) .chip[aria-pressed="true"]{
+  background:var(--cta);color:var(--cta-ink);border-color:transparent;
+}
+.split-receipt .chip-indicator{display:none}
+.split-receipt .chip[aria-pressed="true"] .chip-indicator{display:inline}
+.split-totals{padding:clamp(13px,2.1vw,27px);border:0}
+.split-totals .ledger-summary{margin-top:11px}
+#split-warning:empty,.spending-announcement:empty{display:none}
+.component-dialog{width:min(92vw,810px);max-height:89dvh;overflow:auto;background:var(--paper);color:var(--ink);border:0;border-radius:10px;padding:15px}
+.component-dialog::backdrop{background:#000b}
+.component-dialog img{display:block;max-width:100%;max-height:71dvh;width:auto;margin:12px auto 0;object-fit:contain}
+.receipt-delete-tools{margin:9px 0 12px}
+.danger-action{color:var(--danger-ink)}
+.delete-confirm{background:var(--danger-tint);margin:10px 0;color:var(--ink)}
+.delete-confirm h2{font-size:1.22rem;margin:0}
+.danger-confirm{background:var(--danger-ink);color:var(--paper)}
+.danger-confirm:hover:not(:disabled){background:var(--danger-ink);filter:brightness(.9)}
+.row-check{min-height:44px;display:flex;gap:8px;align-items:center}
+.row-check input[type=checkbox]{width:17px;height:17px;min-height:0;margin:0;accent-color:var(--accent);flex:0 0 auto}
+.spend-receipt>.danger-action{min-height:42px}
+.spend-totals .stat,.bills-stats .stat{border-color:var(--line)}
+.spending-announcement{padding:5px 0;color:var(--accent-dark);font-size:.9rem}
+.bill-review>.bills-list+.bills-list{margin-top:14px;border:0}
+.bill-form-section{border:none}
+@media(min-width:980px){.scan-components{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(17px,3vw,38px);align-items:start}.scan-totals{position:sticky;top:20px}}
+@media(max-width:620px){.receipt-card-fields{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.receipt-card-fields label:first-child{grid-column:1/-1}.component-block{padding:13px}.component-merchant .money{max-width:43%;text-align:right}.spend-analysis{border-top:0;padding-top:13px}}

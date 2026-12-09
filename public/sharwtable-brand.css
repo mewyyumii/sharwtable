@@ -1,0 +1,6 @@
+.app-top header{gap:12px}
+.app-top .brand{font-size:clamp(1.85rem,4vw,2.65rem)}
+.app-top .header-tools{flex:0 0 auto}
+@media(max-width:620px){
+ .app-top .brand{font-size:clamp(1.35rem,4.55vw,1.9rem)}
+}

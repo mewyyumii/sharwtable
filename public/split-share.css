@@ -1,0 +1,13 @@
+.share-dialog {
+  width:min(92vw,33rem);
+  max-height:calc(100dvh - 2rem);
+  padding:clamp(1rem,4vw,1.6rem);
+}
+.share-dialog h2 {font-size:clamp(1.35rem,5vw,1.8rem);line-height:1.15}
+.share-dialog .row {align-items:center}
+.share-dialog .row form {flex:none}
+.share-dialog label {margin-top:1rem}
+.share-dialog textarea {background:var(--component-card);line-height:1.5;resize:vertical}
+.share-dialog .primary {font-family:var(--print-text);font-size:1rem}
+.share-dialog .share-feedback {color:var(--accent-dark);margin-top:.65rem}
+.share-dialog .share-feedback:empty {display:none}

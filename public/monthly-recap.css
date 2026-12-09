@@ -1,0 +1,18 @@
+.recap-page {max-width:58rem}
+.recap-back {margin-bottom:4px;padding-inline:0}
+.recap-panel {display:grid;gap:1rem;margin-top:1.1rem}
+.recap-month-label {width:min(100%,14rem);min-width:0}
+.recap-month-label input {min-height:44px}
+.recap-panel #recap-status {margin:0}
+#recap-status:empty {display:none}
+.recap-stats {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,10.5rem),1fr));gap:.75rem 1.15rem}
+.recap-stat {min-width:0;overflow-wrap:anywhere}
+.recap-stat .money {display:block;font-size:clamp(1.15rem,2.8vw,1.6rem);line-height:1.3}
+.recap-panel .recap-stat p {margin:0}
+.recap-highlight,.recap-panel .recap-empty,.recap-panel .recap-month-note {margin-top:1rem}
+.recap-highlight h2 {font-size:clamp(1.1rem,2vw,1.35rem)}
+.recap-highlight summary {min-height:44px;padding-block:10px;cursor:pointer;color:var(--accent-dark)}
+.recap-list {margin:0;padding:0;list-style:none}
+.recap-list li {padding:.55rem 0;border-top:1px solid var(--line)}
+.recap-change {display:flex;justify-content:space-between;gap:.65rem;flex-wrap:wrap}
+.recap-highlight .recap-list p {margin:.15rem 0 0}

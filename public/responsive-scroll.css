@@ -1,0 +1,45 @@
+/* Billfold follows its viewport. Content flows instead of scaling as a fixed frame. */
+html{scroll-padding-top:16px}
+.shell{display:flex;flex-direction:column;width:100%;max-width:948px;min-height:100vh;min-height:100dvh}
+#view,.app-top,.split-columns>* , .bill-columns>*{min-width:0}
+.footer{margin-top:auto}
+.footer>span{min-width:0;overflow-wrap:anywhere}
+.footer>button{flex:0 0 auto}
+.split-receipt,.split-totals,.bill-review{min-width:0}
+.entry-name,.sample h3{overflow-wrap:anywhere}
+.bill-money{white-space:normal;overflow-wrap:anywhere;text-align:end}
+@media(min-width:980px){
+ .shell{max-width:1280px;padding-inline:clamp(26px,4vw,52px)}
+ .split-columns,.bill-columns{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:clamp(22px,4vw,55px);align-items:start;margin-top:16px}
+ .split-totals{position:sticky;top:20px;border-inline-start:1px solid var(--line);padding-inline-start:clamp(18px,3vw,34px)}
+ .split-receipt .mode-tabs,.split-totals .ledger-summary{margin-top:0}
+ .split-totals .split-actions{margin-top:14px}
+ .bills-sheet .bill-columns{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)}
+ .bill-form-section{border-bottom:0;border-inline-end:1px solid var(--line);padding-inline-end:clamp(18px,3vw,34px)}
+ .bill-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .bill-review>.bills-list:first-child{margin-top:0}
+ #view>.layout{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(22px,4vw,55px)}
+ #ticket{position:sticky;top:20px}
+}
+@media(max-width:800px){
+ #view>.layout{grid-template-columns:minmax(0,1fr);gap:18px}
+ .sample{width:100%}
+}
+@media(max-width:620px){
+ html{scroll-padding-top:116px}
+ .shell{padding-inline:clamp(12px,4vw,22px);padding-bottom:max(16px,env(safe-area-inset-bottom));border-inline:0}
+ .app-top{margin-bottom:18px}
+ .app-top header{height:58px}
+ .app-top .tabs{margin-bottom:0}
+ .app-top .brand{font-size:clamp(1.72rem,7.5vw,2.3rem)}
+ .app-top .tab{min-height:44px;font-size:1.05rem;padding-inline:3px}
+ .theme-switch button,.chip,.ledger-sheet .assignments .chip,.quiet{min-height:44px}
+ .theme-switch button{padding-inline:9px}
+ .entryfields{grid-template-columns:minmax(0,1fr) minmax(78px,30%)}
+ .bill-fields input,.bill-fields select{font-size:1rem}
+ .bill-fields select{min-height:44px}
+ .ledger-summary .row{gap:0}
+ .split-actions .primary{min-width:0}
+ .statgrid .metric{overflow-wrap:anywhere}
+ .footer{gap:5px 10px;align-items:center;flex-wrap:wrap}
+}

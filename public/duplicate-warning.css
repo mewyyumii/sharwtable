@@ -1,0 +1,9 @@
+.duplicate-dialog {
+  width:min(29rem,92vw);
+  max-height:calc(100dvh - 2rem);
+  padding:clamp(1rem,4vw,1.6rem);
+}
+.duplicate-dialog h2 {font-size:clamp(1.35rem,5vw,1.8rem);line-height:1.15}
+.duplicate-dialog p {margin-top:.6rem;color:var(--muted)}
+.duplicate-match {display:grid;gap:.2rem;margin-top:1rem;overflow-wrap:anywhere}
+.duplicate-dialog .primary {font:inherit;font-weight:700}

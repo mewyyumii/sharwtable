@@ -1,0 +1,8 @@
+/* iOS can draw its status-bar blur below the system inset.
+   Leave room before the first controls without making the header sticky. */
+:root[data-ios-home-screen] {--home-screen-top:#fff5e8}
+:root[data-ios-home-screen][data-theme="dark"] {--home-screen-top:#1e1410}
+:root[data-ios-home-screen] .shell {
+  padding-block-start:28px;
+  background:linear-gradient(var(--home-screen-top) 0 24px,transparent 52px);
+}

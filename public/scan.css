@@ -1,0 +1,28 @@
+/* Keep the paper surface continuous beyond the content grid. */
+body{background:var(--paper)}
+.shell{border-inline:0;background:transparent}
+.scan-actions{align-items:center}
+.scan-file{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:44px;cursor:pointer;color:var(--ink);margin:0}
+.scan-file.primary{color:var(--cta-ink)}
+.scan-file input{position:absolute;inset:0;margin:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.scan-file:focus-within{outline:2px solid var(--accent);outline-offset:3px}
+.scan-disabled{opacity:.55;cursor:wait}
+#scan-progress:empty,#receipt-check:empty{display:none}
+#scan-progress,.scan-match{color:var(--accent-dark);font-weight:650}
+#receipt-check:not(:empty){margin-top:15px}
+.receipt-item-field{grid-template-columns:minmax(0,1fr) minmax(72px,27%) auto;align-items:end}
+.receipt-item-field .quiet{min-height:42px;margin-bottom:0;font-size:.84rem}
+.receipt-source{margin-top:14px;border-top:1px solid var(--line);padding-top:9px}
+.receipt-source summary,.people-settings summary{color:var(--accent-dark);cursor:pointer}
+.receipt-source img{display:block;max-height:55vh;max-width:100%;width:auto;margin:10px auto;object-fit:contain}
+.receipt-source pre{white-space:pre-wrap;overflow-wrap:anywhere;max-height:240px;overflow:auto}
+.people-settings{margin:12px 0 0}
+.people-settings .fields{margin-top:10px}
+.scan-aside{min-width:0}
+@media(min-width:980px){.scan-aside{position:sticky;top:20px}.scan-aside #ticket{position:static}}
+@media(max-width:390px){.receipt-item-field{grid-template-columns:minmax(0,1fr) minmax(72px,32%)}.receipt-item-field .quiet{justify-self:start;min-height:34px}}
+/* Edge-to-edge paper surface in both modes; only internal receipt rules remain. */
+.shell{width:100%;max-width:none;padding-inline:clamp(14px,3.25vw,62px)}
+.sample,.split-totals,.bill-form-section{border-inline:0}
+.sample{border-block:0;padding-inline:0}
+@media(min-width:980px){.split-totals,.bill-form-section{padding-inline:0}}

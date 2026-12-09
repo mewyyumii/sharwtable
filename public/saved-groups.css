@@ -1,0 +1,16 @@
+.saved-groups {margin-top:14px;}
+.saved-groups-header h2 {margin:0; font-size:clamp(1.15rem,2vw,1.4rem);}
+.saved-groups-header p {margin:3px 0 0;}
+.saved-groups-picker,#new-saved-group {margin-top:10px;}
+.saved-groups-controls {display:flex; flex-wrap:wrap; align-items:center; gap:8px 10px; margin-top:5px;}
+.saved-groups-controls select {min-width:min(11rem,100%); max-width:100%; min-height:42px; padding:7px 9px; border:1px solid var(--control-border); border-radius:6px; background:var(--field); color:var(--ink); font:inherit;}
+.saved-groups-members,.saved-groups-confirm p,#saved-groups-status {margin:6px 0 0; overflow-wrap:anywhere;}
+#saved-groups-status:empty {display:none;}
+#new-saved-group > summary {width:fit-content; min-height:30px; padding:6px 0; color:var(--accent-dark); cursor:pointer; font-weight:700;}
+.saved-groups-fields {margin-top:5px;}
+.saved-groups-confirm {margin-top:8px; padding:10px 12px; background:var(--component-card); border-radius:8px;}
+.saved-groups button {min-height:42px;}
+@media(max-width:520px){
+ .saved-groups-fields {grid-template-columns:minmax(0,1fr);}
+ .saved-groups-controls select {flex-basis:100%;}
+}

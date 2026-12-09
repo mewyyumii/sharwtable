@@ -1,0 +1,9 @@
+.history-shortcuts {display:flex;flex-wrap:wrap;justify-content:flex-end;gap:8px;flex:0 1 auto}
+.history-shortcuts .budget-entry {flex:1 0 auto;gap:8px 10px}
+.history-shortcuts .budget-entry button {font-size:.91rem;padding-inline:10px}
+@media(max-width:990px){
+ .history-shortcuts {display:grid;justify-content:stretch}
+}
+@media(max-width:760px){
+ .history-shortcuts {grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr))}
+}

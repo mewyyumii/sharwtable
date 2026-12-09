@@ -1,0 +1,20 @@
+.bills-sheet .bills-stats{margin:18px 0 25px}
+.bill-form-section{padding:0 0 24px;border-bottom:1px solid var(--rule)}
+.bill-fields{grid-template-columns:repeat(3,minmax(0,1fr))}
+.bill-fields label:first-child{grid-column:span 2}
+.bill-fields select{appearance:none;min-height:42px;display:block;width:100%;margin-top:4px;border:1px solid var(--control-border);border-radius:4px;padding:8px 28px 8px 8px;background:var(--paper);color:var(--ink);font:inherit;font-weight:500;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 15px) 18px,calc(100% - 10px) 18px;background-size:5px 5px;background-repeat:no-repeat}
+.bill-status-line:empty{display:none}
+.bill-status-line{color:var(--accent-dark);margin-top:8px}
+.bills-list{margin-top:24px}
+.bills-list+.bills-list{padding-top:18px;border-top:1px solid var(--rule)}
+.bill-entry{border-bottom:1px solid var(--line);padding:13px 0 12px;min-width:0}
+.bill-entry-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.bill-entry-head>div{min-width:0}.bill-entry h3{font-size:1.25rem;overflow-wrap:anywhere}
+.bill-money{white-space:nowrap}
+.bill-entry-date{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:6px 0 0;color:var(--muted);font-size:.88rem}
+.bill-status{font-weight:700}
+.bill-status.bill-urgent{color:var(--accent-dark)}
+.bill-actions{margin-top:9px;align-items:center}
+.bill-actions .quiet{min-height:42px;padding-inline:8px}
+.bill-privacy{padding-top:15px;font-size:.9rem}
+@media(max-width:620px){.bill-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.bills-stats .metric{overflow-wrap:anywhere}}

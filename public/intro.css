@@ -1,0 +1,37 @@
+/* The intro sits directly on the shared page background. */
+.billfold-intro{
+ padding:clamp(30px,5vw,69px) 0;
+ min-height:clamp(300px,33vw,450px);
+ display:flex;align-items:center;
+}
+.intro-copy{width:100%;max-width:750px}
+.billfold-intro h1{
+ max-width:19ch;
+ margin:0;
+ font-size:clamp(2.4rem,6.3vw,5rem);
+ font-weight:850;line-height:1.01;letter-spacing:-.048em;
+ text-wrap:balance;
+}
+.billfold-intro .intro-phrase{display:inline-block;max-width:100%}
+.billfold-intro .intro-detail{
+ max-width:53ch;margin-top:15px;color:var(--muted);
+ font-size:clamp(1rem,1.9vw,1.25rem);line-height:1.53;
+}
+.billfold-intro .scan-safety-note{margin-block:4px 0}
+.billfold-intro .intro-actions{margin-top:23px}
+.billfold-intro .intro-primary{
+ font-family:inherit;letter-spacing:0;font-size:1rem;font-weight:780;
+}
+.billfold-intro #scan-progress{color:var(--accent-dark);margin:10px 0 0}
+.intro-alternative{
+ margin-top:16px;
+ display:flex;align-items:center;justify-content:space-between;
+ gap:12px 26px;flex-wrap:wrap;
+}
+.intro-alternative .intro-manual{flex:none}
+@media(max-width:620px){
+ .billfold-intro{min-height:0;padding-block:30px 28px}
+ .billfold-intro .intro-detail{margin-top:12px}
+ .billfold-intro .intro-actions{margin-top:18px}
+ .intro-alternative{align-items:flex-start}
+}

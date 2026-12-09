@@ -1,0 +1,58 @@
+/* One full-bleed canvas behind the navigation, all four views, and the footer. */
+:root {
+  color-scheme: light;
+  background-color:var(--canvas-base);
+  --canvas-base:#f6ece1;
+  --canvas-warm:radial-gradient(ellipse 75rem 56rem at 97% 1rem,#eacbb3 0%,transparent 76%);
+  --canvas-low:radial-gradient(ellipse 68rem 46rem at -8% 100%,#e8cfb8 0%,transparent 76%);
+  --canvas-flow:linear-gradient(143deg,#fffbf2 0%,#f8efdf 48%,#f1e1d0 100%);
+  --component:#fff5e89e;
+  --component-card:#eddbc896;
+  --panel-shadow:0 5px 18px #45291610;
+  --field:#fff9f1;
+  --secondary:#f6e5d5;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --canvas-base:#17100e;
+  --canvas-warm:radial-gradient(ellipse 78rem 59rem at 101% 3rem,#713517 0%,#442012 39%,transparent 76%);
+  --canvas-low:radial-gradient(ellipse 67rem 41rem at -8% 100%,#492316 0%,transparent 77%);
+  --canvas-flow:linear-gradient(143deg,#110e0d 0%,#1f1612 51%,#21130f 100%);
+  --component:#100e0eab;
+  --component-card:#26201e9e;
+  --panel-shadow:0 5px 18px #0003;
+  --field:#291b16;
+  --secondary:#422a1f;
+}
+body {
+  position:relative;
+  isolation:isolate;
+  background:var(--canvas-warm),var(--canvas-low),var(--canvas-flow),var(--canvas-base);
+  background-repeat:no-repeat;
+}
+/* The supplied artwork is subtle and fades into the page gradient, not a boxed hero. */
+:root[data-theme="dark"] body::before {
+  display:block;
+  inset:0 0 auto;
+  /* Keep decorative art from extending the scrollable page on short views. */
+  height:min(100%,clamp(760px,110svh,1080px));
+  z-index:-1;
+  background:linear-gradient(103deg,#160e0cd9,#1b100c59),url("images/billfold-background.jpg") center 43% / cover no-repeat;
+  opacity:.55;
+  mask-image:linear-gradient(#000 0%,#000 18%,transparent 100%);
+}
+.app-top {background:transparent}
+.secondary,.chip {background-color:var(--secondary)}
+.component-block input:not([type="checkbox"]):not([type="file"]),
+.component-block select,.component-block textarea,.bill-form-section input,.bill-form-section select {
+  background-color:var(--field);
+}
+.component-block,.bill-form-section,.bill-review>.bills-list,.bills-stats {box-shadow:var(--panel-shadow)}
+.component-dialog {background:var(--field)}
+.spend-receipt,.bill-entry {
+  margin-top:10px;
+  padding:clamp(10px,1.5vw,16px);
+  border:0;
+  border-radius:7px;
+  background:var(--component-card);
+}
